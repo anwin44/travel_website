@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Mozilla Headline", sans-serif;
+}
+  .hero {
+      height: 100vh;
+      width: 100%;
+      background: url("https://theplanetd.com/images/The-Planet-D-header-tablet.jpg") no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end; /* pushes content to left side */
+    }
+
+    .content-box {
+      background: rgba(0, 0, 0, 0.6); /* black transparent background */
+      color: #fff;
+      padding: 2rem;
+      max-width: 500px;
+       margin-right: 8%; /* little spacing from left edge */
+      border-radius: 10px;
+    }
+
+    .content-box h1 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .content-box h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      font-weight: bold;
+    }
+
+    .search-box {
+      display: flex;
+      margin-top: 1rem;
+    }
+
+    .search-box input {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      outline: none;
+    }
+
+    .search-box button {
+      background: #004a7c;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+
+    .popular {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .popular span {
+      color: #fff;
+      margin-right: 5px;
+    }
+
+    .popular a {
+      color: #d5d5d2;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+
+    .images{
+        padding-left: 150px;
+    }
+
